@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "mcpServers": {
+    "npmscan": {
+      "type": "streamable-http",
+      "url": "https://npmscan.com/api/mcp",
+      "description": "NPMScan: check npm packages for known vulnerabilities, malware, typosquatting, maintainer-takeover signals, and publish provenance; audit dependency sets and lockfiles; generate SBOMs and remediation playbooks. Read-only.",
+      "timeout": 30000
+    }
+  }
+}

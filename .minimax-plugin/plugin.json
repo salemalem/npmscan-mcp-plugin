@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "name": "npmscan",
+  "displayName": "NPMScan",
+  "version": "3.1.3",
+  "description": "Detect malicious, vulnerable, or typosquatted npm packages from a conversation. Search the npm registry or compare 2-5 candidates before adding a dependency; inspect maintainers, install scripts, and Sigstore publish provenance before installing; audit a whole package.json, lockfile, SBOM, or GitHub repo — including transitive dependencies, license compliance, and before/after PR diffs — against OSV.dev, GitHub Security Advisories, and NIST NVD (with CISA KEV and FIRST EPSS enrichment); then get a prioritized remediation ranking, incident-response playbooks, a CI-ready PASS/WARN/FAIL merge gate, safer-alternative suggestions, and a generated CycloneDX/SPDX SBOM. Free, read-only MCP server at npmscan.com.",
+  "author": "BlockHacks.io",
+  "icon": "icon.png",
+  "category": "Code",
+  "exampleQueries": [
+    "Is the npm package left-pad safe to install?",
+    "Audit my package.json for vulnerable or malicious dependencies",
+    "Should this dependency bump PR be blocked? axios 1.6.0 to 1.7.2"
+  ],
+  "apps": [],
+  "mcpServers": ["npmscan.mcp.json"],
+  "skills": [
+    "skills/ci-pr-gate/SKILL.md",
+    "skills/dependency-audit/SKILL.md",
+    "skills/incident-response/SKILL.md",
+    "skills/new-dependency-evaluation/SKILL.md",
+    "skills/package-trust-check/SKILL.md"
+  ]
+}
